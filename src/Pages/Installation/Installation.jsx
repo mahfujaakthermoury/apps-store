@@ -55,7 +55,7 @@ const Installation = () => {
               className="select focus:outline-none border border-gray-400 hover:cursor-pointer w-52 md:text-lg font-medium"
             >
               <option disabled value="">
-                Sort by Download
+                Sort By Size
               </option>
               <option value="asc">Low to High</option>
               <option value="dsc">High to Low</option>

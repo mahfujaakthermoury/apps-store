@@ -67,7 +67,7 @@ const Navbar = ({navbarOpen, setNavbarOpen}) => {
                 className="w-10 h-10 md:w-12 md:h-12 sm:hidden lg:block ml-3"
               />
               <span className="bg-linear-to-br from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent text-3xl font-bold lg:flex hidden md:block">
-                HERO.APPS
+                HERO.IO
               </span>
             </div>
           </div>
@@ -79,7 +79,7 @@ const Navbar = ({navbarOpen, setNavbarOpen}) => {
               className="justify-center items-center gap-2 cursor-pointer md:hidden flex"
             >
               <span className="bg-linear-to-br from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent text-3xl font-bold lg:flex hidden sm:block">
-                HERO.APPS
+                HERO.IO
               </span>
             </div>
 
