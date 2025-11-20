@@ -91,20 +91,20 @@
   },
   {
     "id": 6,
-    "image": "https://icons.iconarchive.com/icons/chrisbanks2/cold-fusion-hd/128/netflix-icon.png",
-    "title": "Netflix",
-    "companyName": "Netflix, Inc.",
-    "description": "Netflix is the world's leading subscription streaming service for watching TV episodes and movies on your phone, tablet, or TV. The application provides thousands of titles, including original series, documentaries, and feature films across virtually every genre. Key features include personalized content recommendations based on viewing history, multiple user profiles, offline downloads for viewing without an internet connection, and parental controls. Its purpose is to deliver an unparalleled on-demand entertainment experience. Use-cases revolve around casual viewing, binging entire series, and discovering new content from their exclusive library, replacing traditional scheduled television viewing.",
+    "image": "https://i.ibb.co.com/GfbpMvSK/download.jpg",
+    "title": "Candy Crush Saga",
+    "companyName": "King",
+    "description": "Candy Crush Saga is a popular free-to-play match-three puzzle video game. The game’s purpose is to challenge players with hundreds of levels by swapping colored candy pieces on a game board to make a match of three or more of the same color, eliminating those candies and replacing them with new ones. Key features include special candies with unique powers (e.g., striped, wrapped, color bomb), various game modes like 'Target Score' and 'Collect Ingredients,' and a social aspect allowing connection with Facebook friends. Its use-cases are primarily casual gaming for quick bursts of entertainment, providing a simple yet addictive distraction that appeals to a massive, global audience across all age groups.",
     "size": 85,
-    "reviews": 12000000,
-    "ratingAvg": 4.2,
+    "reviews": 45000000,
+    "ratingAvg": 4.4,
     "downloads": 1000000000,
     "ratings": [
-      { "name": "1 Star", "count": 720000 },
-      { "name": "2 Star", "count": 600000 },
-      { "name": "3 Star", "count": 1180000 },
-      { "name": "4 Star", "count": 3500000 },
-      { "name": "5 Star", "count": 6000000 }
+      { "name": "1 Star", "count": 1500000 },
+      { "name": "2 Star", "count": 1000000 },
+      { "name": "3 Star", "count": 3000000 },
+      { "name": "4 Star", "count": 10000000 },
+      { "name": "5 Star", "count": 29500000 }
     ]
   },
   {
@@ -307,20 +307,20 @@
   },
   {
     "id": 18,
-    "image": "https://i.ibb.co.com/GfbpMvSK/download.jpg",
-    "title": "Candy Crush Saga",
-    "companyName": "King",
-    "description": "Candy Crush Saga is a popular free-to-play match-three puzzle video game. The game’s purpose is to challenge players with hundreds of levels by swapping colored candy pieces on a game board to make a match of three or more of the same color, eliminating those candies and replacing them with new ones. Key features include special candies with unique powers (e.g., striped, wrapped, color bomb), various game modes like 'Target Score' and 'Collect Ingredients,' and a social aspect allowing connection with Facebook friends. Its use-cases are primarily casual gaming for quick bursts of entertainment, providing a simple yet addictive distraction that appeals to a massive, global audience across all age groups.",
+    "image": "https://icons.iconarchive.com/icons/chrisbanks2/cold-fusion-hd/128/netflix-icon.png",
+    "title": "Netflix",
+    "companyName": "Netflix, Inc.",
+    "description": "Netflix is the world's leading subscription streaming service for watching TV episodes and movies on your phone, tablet, or TV. The application provides thousands of titles, including original series, documentaries, and feature films across virtually every genre. Key features include personalized content recommendations based on viewing history, multiple user profiles, offline downloads for viewing without an internet connection, and parental controls. Its purpose is to deliver an unparalleled on-demand entertainment experience. Use-cases revolve around casual viewing, binging entire series, and discovering new content from their exclusive library, replacing traditional scheduled television viewing.",
     "size": 85,
-    "reviews": 45000000,
-    "ratingAvg": 4.4,
+    "reviews": 12000000,
+    "ratingAvg": 4.2,
     "downloads": 1000000000,
     "ratings": [
-      { "name": "1 Star", "count": 1500000 },
-      { "name": "2 Star", "count": 1000000 },
-      { "name": "3 Star", "count": 3000000 },
-      { "name": "4 Star", "count": 10000000 },
-      { "name": "5 Star", "count": 29500000 }
+      { "name": "1 Star", "count": 720000 },
+      { "name": "2 Star", "count": 600000 },
+      { "name": "3 Star", "count": 1180000 },
+      { "name": "4 Star", "count": 3500000 },
+      { "name": "5 Star", "count": 6000000 }
     ]
   },
   {

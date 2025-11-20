@@ -56,13 +56,13 @@ const Banner = () => {
           </div>
           <div className="flex flex-col space-y-2  md:space-y-3 lg:space-y-4">
             <span className="text-sm md:text-[17px] lg:text-xl">Total Reviews</span>
-            <span className="font-bold text-2xl md:text-4xl lg:text-6xl">{totalReviews < 1_000_000_000 ? `${(totalReviews / 1_000_000).toFixed(1)}M` : `${(totalReviews / 1_000_000_000).toFixed(1)}B`}</span>
-            <span className="text-xs md:text-sm lg:text-base">45% more than last month</span>
+            <span className="font-bold text-2xl md:text-4xl lg:text-6xl">{totalReviews < 1_000_000_000 ? `${(totalReviews / 1_000_000).toFixed(1)}K` : `${(totalReviews / 1_000_000_000).toFixed(1)}M`}</span>
+            <span className="text-xs md:text-sm lg:text-base">46% more than last month</span>
           </div>
           <div className="flex flex-col space-y-2  md:space-y-3 lg:space-y-4">
             <span className="text-sm md:text-[17px] lg:text-xl">Active Apps</span>
             <span className="font-bold text-2xl md:text-4xl lg:text-6xl">{activeApps}</span>
-            <span className="text-xs md:text-sm lg:text-base">6 more will Launch</span>
+            <span className="text-xs md:text-sm lg:text-base">31 more will Launch</span>
           </div>
         </div>
       </div>
